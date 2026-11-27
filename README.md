@@ -207,7 +207,3 @@ This is an educational shell with a deliberately small command grammar:
 - `log` is rejected inside pipelines. History is a shared file without coordination between simultaneous shell sessions.
 - Arrow-key history navigation and tab completion are not implemented. Input lines should be at most 4095 bytes.
 - The process-inspection and manual-page parsers are lightweight implementations, and `iMan` uses unencrypted HTTP.
-
-## Origin and attribution
-
-The shell modules were extracted from `OSN/mini-project-1-Egomax4/MiniProject-1`, originally part of the OSN Monsoon 2024 coursework. This repository adds standalone packaging, portability fixes, execution/history fixes, documentation, and automated checks. See [NOTICE.md](NOTICE.md) for the source reference and original author attribution.
