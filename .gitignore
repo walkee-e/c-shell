@@ -1,0 +1,11 @@
+/bin/
+/build/
+*.o
+*.d
+*.swp
+*.swo
+.DS_Store
+.c-shell_history
+__pycache__/
+core
+core.*
